@@ -41,32 +41,6 @@
    </tr>
  </table>
 
-<h3 align="center">Awards & Qualifications</h3>
-
- <table>
-   <tr>
-    <td>
-        <div>
-            <p>🏅 삼성청년 SW 아카데미 12기 특화 프로젝트 우수 (2025.05)</p>
-            <p>🏅 삼성청년 SW 아카데미 12기 1학기 성적 우수 (2024.11)</p>
-            <p>🏅 삼성 SW 모의 역량테스트 A+ (2024.11)</p>
-        </div>
-    </td>
-    <td>
-       <p>📜 SQLD (한국데이터산업진흥원 / 2024.09)</p>
-       <p>📜 OPIC IM3 (멀티캠퍼스 / 2024.09)</p>
-    </td>
-   </tr>
- </table>
-
-<h3 align="center">🌱Trainings🌱</h3>
-
-* 42Seoul 10th (2023.07 ~ 2024.06, SSAFY 입과를 위해 중도 퇴소)
-
-* SSAFY 12th (2024.07 ~ 2025.06)
-
-* 오픈소스 컨트리뷰션 아카데미 2024 체험형 2차 (2024.09 ~ 2024.10)
-
 <h3 align="center">❤️Projects❤️</h3>
 
 <!-- <h4>🚀 Team Projects 🚀</h4>
@@ -87,18 +61,6 @@
 ![divider](https://capsule-render.vercel.app/api?type=rect&height=1&color=gradient)
 
 </div>
-
-<!-- about my github - 어떻게 활용하고 있는지에 대한 설명 & github stat과 백준 stat -->
- <table>
-   <tr>
-    <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=minjeeki&show_icons=true&theme=radical" />
-    </td>
-    <td>
-        <img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=minjeeki" />
-    </td>
-   </tr>
- </table>
 
 
 <!-- pin list - git commit 시간대 & recently activity -->
