@@ -7,16 +7,18 @@ Frontend engineer. I solve problems by looking at them from both the big picture
 - Before I build a feature or fix a problem, I first understand what that piece means to the service as a whole and which other features it affects.
 - Then I break the problem down into the smallest units I can verify, and work from tests and measurements.
 
-## Highlights
-
-- **API redesign:** Cut data calls on re-entry from 9 to 1 and p50 latency by 82% by proposing a dedicated read API for a multi-step async flow and building it in FastAPI
-- **Rendering performance:** Cut TBT by 98% (500ms → 10ms) by finding a main-thread bottleneck with performance profiling and moving it to a Web Worker
-- **Image optimization:** Cut LCP by 86% (about 10s → 1.4s) with WebP, hero image preload and lazy loading
-
 ## Experience
 
-- **Atomatrix**, Frontend Engineer (2026.07 - present): Frontend, API design and backend for a B2B SaaS platform
-- **LKS BROTHERS**, Frontend Engineer (2025.07 - 2026.01): Sole frontend engineer for two new-business MVPs, including auth and payment flows
+### Atomatrix | Frontend Engineer | 2026.07 - present
+Lead frontend developer of **CANDDIE**, a B2B SaaS for drug design, building backend APIs when needed
+
+- Designed and built a dedicated read API, cutting data calls from 9 to 1 and p50 latency by 82%
+- Moved structure rendering to a Web Worker, cutting TBT by 98%
+
+### LKS BROTHERS | Frontend Engineer | 2025.07 - 2026.01
+Joined through the SSAFY corporate partnership program; sole frontend developer for two blockchain MVPs
+
+- Cut LCP by 86% with image optimization
 
 ## Projects & Open Source
 
